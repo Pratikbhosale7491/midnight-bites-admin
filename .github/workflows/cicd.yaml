@@ -12,6 +12,7 @@ env:
 jobs:
   build-admin-backend:
     runs-on: ubuntu-latest
+
     steps:
       - name: Checkout code
         uses: actions/checkout@v3
@@ -55,6 +56,7 @@ jobs:
   build-admin-frontend:
     runs-on: ubuntu-latest
     needs: build-admin-backend
+
     steps:
       - name: Checkout code
         uses: actions/checkout@v3
